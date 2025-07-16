@@ -1,8 +1,14 @@
 # Information
 Location: `/Schedule I/UserData/Bread_Storage_Tweaks/`
 
+> [!CAUTION]  
+> Removing the mod or downsizing the slot limits will delete any items in the extra slots!
+
 > [!IMPORTANT]  
 > It only gets made after you launch and exit the game for the first time!
+
+> [!IMPORTANT]  
+> If u change settings while ingame u will need to restart the game!
 
 > [!TIP]
 > If u want to reset to defaults, delete the whole folder, respective file or just the entry
