@@ -1,5 +1,13 @@
-# Defaults
+# Information
+Location: `/Schedule I/UserData/Bread_Storage_Tweaks/`
 
+> [!IMPORTANT]  
+> It only gets made after you launch and exit the game for the first time!
+
+> [!TIP]
+> If u want to reset to defaults, delete the whole folder, respective file or just the entry
+
+# Defaults
 <details>
 <summary><strong>Cars</strong></summary>
 
