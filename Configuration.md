@@ -1,4 +1,4 @@
-# Configuration Defaults
+# Defaults
 
 <details>
 <summary><strong>Cars</strong></summary>
